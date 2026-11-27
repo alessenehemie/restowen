@@ -1,30 +1,35 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="csrf-token" content="{{ csrf_token() }}">
-
-        <title>{{ config('app.name', 'Laravel') }}</title>
-
-        <!-- Fonts -->
-        <link rel="preconnect" href="https://fonts.bunny.net">
-        <link href="https://fonts.bunny.net/css?family=figtree:400,500,600&display=swap" rel="stylesheet" />
-
-        <!-- Scripts -->
-        @vite(['resources/css/app.css', 'resources/js/app.js'])
-    </head>
-    <body class="font-sans text-gray-900 antialiased">
-        <div class="min-h-screen flex flex-col sm:justify-center items-center pt-6 sm:pt-0 bg-gray-100">
-            <div>
-                <a href="/">
-                    <x-application-logo class="w-20 h-20 fill-current text-gray-500" />
-                </a>
+<head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="{{ csrf_token() }}">
+    <title>{{ config('app.name', 'Restowen') }} · Connexion</title>
+    <link rel="icon" href="{{ asset('assets/images/babuka-logo-mark.svg') }}" type="image/svg+xml">
+    <link rel="preload" href="{{ asset('assets/fonts/plus-jakarta-sans-latin-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ asset('assets/css/fonts.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/bootstrap-icons.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/restowen-enhancements.css') }}">
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
+</head>
+<body class="rw-auth-page">
+    <main class="rw-auth-shell">
+        <aside class="rw-auth-story" aria-label="Restowen">
+            <div class="rw-auth-story__shade"></div>
+            <a class="rw-auth-brand" href="{{ route('home') }}"><img src="{{ asset('assets/images/babuka-logo-mark.svg') }}" alt=""><span>resto<b>wen</b></span></a>
+            <div class="rw-auth-story__copy">
+                <span class="rw-auth-eyebrow"><i class="bi bi-stars"></i> La belle cuisine ivoirienne</span>
+                <h1>Le goût du partage,<br><em>au quotidien.</em></h1>
+                <p>Un espace simple pour faire vivre le restaurant et accueillir chaque client avec soin.</p>
             </div>
-
-            <div class="w-full sm:max-w-md mt-6 px-6 py-4 bg-white shadow-md overflow-hidden sm:rounded-lg">
+            <div class="rw-auth-story__foot"><span><i class="bi bi-geo-alt"></i> Abidjan, Côte d’Ivoire</span><span>Fait avec cœur · Restowen</span></div>
+        </aside>
+        <section class="rw-auth-content">
+            <div class="rw-auth-card">
+                <a class="rw-auth-mobile-brand" href="{{ route('home') }}"><img src="{{ asset('assets/images/babuka-logo-mark.svg') }}" alt=""><span>resto<b>wen</b></span></a>
                 {{ $slot }}
             </div>
-        </div>
-    </body>
+            <p class="rw-auth-copyright">© {{ date('Y') }} Restowen · Accès réservé à l’équipe</p>
+        </section>
+    </main>
+</body>
 </html>

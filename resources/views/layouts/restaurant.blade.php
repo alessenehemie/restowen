@@ -12,9 +12,10 @@
     <link rel="stylesheet" href="{{ asset('assets/css/swiper-bundle.min.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/responsive.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/restowen-enhancements.css') }}">
     <style>
       .rw-header-actions{display:flex;align-items:center;gap:12px}.rw-brand{font-family:Fraunces,serif;font-weight:700;font-size:1.55rem;color:var(--bb-ink)}.rw-brand span{color:var(--bb-paprika)}
-      .rw-alert{position:relative;z-index:5}.rw-empty{padding:3rem;text-align:center;background:var(--bb-cream);border-radius:20px}.rw-price{font-family:Fraunces,serif;font-weight:700;color:var(--bb-paprika);font-size:1.2rem}.rw-label{display:block;font-size:.86rem;font-weight:700;margin:0 0 .35rem}.rw-input{width:100%;padding:.8rem 1rem;border:1px solid #dedbd5;border-radius:12px;margin-bottom:1rem}.rw-panel{background:white;border:1px solid #e9e6df;border-radius:18px;padding:1.5rem;margin-bottom:1rem}.rw-status{display:inline-flex;padding:.4rem .85rem;border-radius:99px;background:#f5e5da;color:#8d341b;font-weight:700;text-transform:capitalize}.rw-footer{padding:2rem 0;background:#20231e;color:#fff}.rw-footer a{color:#f1cf87}
+      .rw-alert{position:relative;z-index:5}.rw-empty{padding:3rem;text-align:center;background:var(--bb-cream);border-radius:20px}.rw-price{font-family:Fraunces,serif;font-weight:700;color:var(--bb-paprika);font-size:1.2rem}.rw-label{display:block;font-size:.86rem;font-weight:700;margin:0 0 .35rem}.rw-input{width:100%;padding:.8rem 1rem;border:1px solid #dedbd5;border-radius:12px;margin-bottom:1rem}.rw-panel{background:white;border:1px solid #e9e6df;border-radius:18px;padding:1.5rem;margin-bottom:1rem}.rw-status{display:inline-flex;padding:.4rem .85rem;border-radius:99px;background:#f5e5da;color:#8d341b;font-weight:700;text-transform:capitalize}.rw-footer{padding:2rem 0;background:#20231e;color:#fff}.rw-footer a{color:#f1cf87}.rw-form-error{margin:-.65rem 0 1rem;color:#b42318;font-size:.82rem}
     </style>
     @stack('head')
 </head>
