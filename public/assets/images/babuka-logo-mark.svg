@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Babuka restaurant logo mark">
+  <title>Babuka logo mark</title>
+  <!-- Plate -->
+  <circle cx="24" cy="24" r="23" fill="#D9552F"/>
+  <circle cx="24" cy="24" r="19.5" fill="none" stroke="#FBF6EE" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 4"/>
+  <!-- Serving bowl -->
+  <path d="M11.5 26.5h25a12.5 12.5 0 0 1-25 0Z" fill="#FBF6EE"/>
+  <rect x="9" y="24.4" width="30" height="2.6" rx="1.3" fill="#FBF6EE"/>
+  <!-- Steam -->
+  <path d="M19 20.5c-2-2.2-.4-3.7 0-5.4.3-1.5-.5-2.6-1.4-3.4" fill="none" stroke="#F2B138" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M24 19.6c-2.2-2.6-.5-4.3 0-6.2.4-1.7-.5-3-1.5-4" fill="none" stroke="#F2B138" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Leaf -->
+  <path d="M29.4 20.4c-1.6-3.4 1-6.6 5.6-6.8-.2 4.3-2.6 6.7-5.6 6.8Z" fill="#F2B138"/>
+  <path d="M30 20.2c1-1.9 2.4-3.5 4.2-4.7" fill="none" stroke="#D9552F" stroke-opacity=".6" stroke-width="1" stroke-linecap="round"/>
+</svg>
