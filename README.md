@@ -4,7 +4,7 @@ Application web de gestion de restaurant construite avec Laravel 13, Blade, Lara
 
 ## Démarrage sous Laragon
 
-1. Créer une base MySQL vide appelée `restowen` dans HeidiSQL.
+1. Créer une base MySQL vide appelée `restowen` dans phpMyAdmin.
 2. Copier `.env.example` vers `.env` si `.env` n’existe pas, puis renseigner `DB_HOST`, `DB_DATABASE`, `DB_USERNAME` et `DB_PASSWORD`.
 3. Dans le dossier du projet, lancer :
 
@@ -36,6 +36,14 @@ Ce compte sert à la première connexion locale. Le modifier avant une démonstr
 - Migrations et données de démonstration; historique des statuts, mouvements et journal d’audit.
 
 Les photos importées par l’administration sont stockées sur le disque Laravel `public`. La configuration locale conserve les sessions en fichier et les e-mails de réinitialisation doivent être configurés via Mailpit dans `.env`.
+
+## Commandes regroupées par table
+
+Une personne peut envoyer un seul panier pour tout le groupe. Sinon, chaque convive scanne le QR de la table et envoie son propre panier. Tant que le serveur n’a pas transmis le lot, toutes les commandes envoyées par ce QR rejoignent le même groupe. Le serveur traite chaque demande puis clique sur **Transmettre le groupe**. Une demande encore en attente bloque la transmission.
+
+La cuisine voit alors une carte par groupe et par table. **Commencer tout le groupe** démarre toutes ses commandes et débite les stocks dans une transaction unique. Si le stock manque pour une seule commande, rien ne démarre. **Tout le groupe est prêt** passe toutes les commandes du lot à l’état prêt ensemble. Chaque commande conserve son code de suivi et peut ensuite être servie et réglée séparément.
+
+Après avoir copié cette version sur une installation Restowen existante, lancer `php artisan migrate` à la racine du projet pour créer `groupes_commandes` et relier les commandes en cours. Cette migration conserve les commandes existantes et rattache les commandes encore reçues ou en préparation à un groupe par table. Ne pas utiliser `migrate:fresh` sur une base contenant des données.
 
 ## Stack
 

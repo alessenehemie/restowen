@@ -35,7 +35,7 @@ Route::middleware(['auth','active','role:serveur|admin'])->prefix('salle')->name
 });
 Route::middleware(['auth','active','role:cuisinier|admin'])->prefix('cuisine')->name('cuisine.')->group(function () {
     Route::get('/commandes', [EspaceController::class,'cuisine'])->name('commandes');
-    Route::patch('/commandes/{commande}/{action}', [EspaceController::class,'transition'])->whereIn('action',['en-cours','prete'])->name('transition');
+    Route::patch('/groupes/{groupe}/{action}', [EspaceController::class,'kitchenTransition'])->whereIn('action',['en-cours','prete'])->name('groupes.transition');
 });
 Route::middleware(['auth','active','role:admin'])->prefix('admin')->name('admin.')->group(function () {
     Route::get('/', [EspaceController::class,'dashboard'])->name('dashboard');
